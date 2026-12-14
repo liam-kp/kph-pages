@@ -176,6 +176,14 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
 .st .n{background:var(--num)}
 .pkg:not(.full) .price{color:var(--num)}
 .hl{color:var(--num);font-weight:600;white-space:nowrap}
+details.more{margin-top:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+details.more summary{cursor:pointer;list-style:none;padding:12px 14px;font-weight:600;font-size:15px;color:var(--num);display:flex;justify-content:space-between;align-items:center}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"+";font-size:22px;line-height:1}
+details.more[open] summary::after{content:"\2212"}
+.morebody{padding:0 14px 14px}.morebody h3{font-size:20px!important}
+.st>div{min-width:0;flex:1}
+@media (max-width:720px){.tbl th,.tbl td{padding:7px 6px}.tbl{font-size:13px}}
 </style>
 
 <body>
@@ -238,7 +246,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
       <ul><li><b>Sell all</b> - take the full developer profit.</li><li><b>Keep the beach villa</b> - enjoy it, and sell the second (and third) villa.</li></ul>
     </div>
   </div>
-  <p class="muted small" style="margin-top:12px">Build figures are estimates until a contractor quote - see the full breakdown below.</p>
+  <p class="muted small" style="margin-top:12px">Build figures are estimates until a contractor quote - the full breakdown is in Part 2.</p>
 </section>
 
 <section id="deal">
@@ -262,7 +270,37 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
   <h2>The build</h2>
   <div class="flow">
     <div class="st"><span class="n">1</span><div><h3>We decide what to build</h3><p>Together we choose the plan: Plan B - Villa 1 on the beach and Villa 3 up the slope, or Plan A - three villas. The plans and renders are below.</p></div></div>
-    <div class="st"><span class="n">2</span><div><h3>You fund and lead the construction</h3><p>Our estimate for Plan B is <span class="hl">THB 25.25M</span>: Villa 1 with the infrastructure for the whole land <span class="hl">THB 15.85M</span>, and Villa 3 <span class="hl">THB 9.4M</span>. The full open-book breakdown is below.</p></div></div>
+    <div class="st"><span class="n">2</span><div><h3>You fund and lead the construction</h3><p>Our estimate for Plan B is <span class="hl">THB 25.25M</span>: Villa 1 with the infrastructure for the whole land <span class="hl">THB 15.85M</span>, and Villa 3 <span class="hl">THB 9.4M</span>. </p></div></div>
+    <details class="more" style="margin-top:0"><summary>Show how we got to THB 15.85M for Villa 1</summary><div class="morebody">
+
+  <h3 style="margin-top:26px;font-size:24px">1. The villa - by area</h3>
+  <table class="tbl">
+    <tr><th>Item</th><th class="r">Area</th><th class="r">THB / sqm</th><th class="r">THB</th></tr>
+    <tr><td>House - enclosed area</td><td class="r">150 sqm</td><td class="r">25,000</td><td class="r">3,750,000</td></tr>
+    <tr><td>Terraces</td><td class="r">123 sqm</td><td class="r">16,000</td><td class="r">1,968,000</td></tr>
+    <tr><td>Pool</td><td class="r">31 sqm</td><td class="r">24,000</td><td class="r">744,000</td></tr>
+    <tr class="sub"><td>Villa 1 - construction</td><td class="r">304 sqm</td><td class="r"></td><td class="r">6,462,000</td></tr>
+  </table>
+
+  <h3 style="margin-top:26px;font-size:24px">2. The land - infrastructure, done once</h3>
+  <table class="tbl">
+    <tr><th>Item</th><th class="r">THB</th></tr>
+    <tr><td>Access road<span class="d">111 sqm x THB 1,600</span></td><td class="r">177,560</td></tr>
+    <tr><td>Site infrastructure<span class="d">Retaining wall, power (transformer, meters), water, pump room, boundary walls, landscaping. Serves all villas on the land.</span></td><td class="r">4,854,200</td></tr>
+    <tr><td>Project management and supervision</td><td class="r">1,160,000</td></tr>
+    <tr><td>Contingency 5%</td><td class="r">632,688</td></tr>
+    <tr class="sub"><td>Minimum to build Villa 1 and the site</td><td class="r">13,286,448</td></tr>
+  </table>
+
+  <h3 style="margin-top:26px;font-size:24px">3. Ready to sell or rent</h3>
+  <table class="tbl">
+    <tr><th>Item</th><th class="r">THB</th></tr>
+    <tr><td>Furniture</td><td class="r">800,000</td></tr>
+    <tr><td>Solar panels</td><td class="r">180,000</td></tr>
+    <tr><td>Allowance - not priced yet<span class="d">Permit fees, structural and MEP drawings, site insurance, water connection.</span></td><td class="r">1,583,552</td></tr>
+    <tr class="tot"><td>Villa 1 - full estimate</td><td class="r">15,850,000</td></tr>
+  </table>
+  <p class="muted small">About THB 52,000 per sqm of total villa area (304 sqm), all-in, including the infrastructure for the whole land. The infrastructure is paid once - Villa 3 uses it too, so Villa 3 costs less (THB 9.4M estimate: 185 sqm house, 106 sqm terraces, 22 sqm pool, plus furniture and solar).</p></div></details>
     <div class="st"><span class="n">3</span><div><h3>Build it for less</h3><p>You just finished a build on the island. Use your experience and your contractors to beat our estimate - every baht saved is profit for both of us.</p></div></div>
     <div class="st"><span class="n">4</span><div><h3>Sell, or keep the beach villa</h3><p>I run marketing and sales. We sell everything, or keep the beach villa and sell the second (and third).</p></div></div>
   </div>
@@ -354,7 +392,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
         <h3>Villa 1 - on the beach</h3>
         <div class="s">Plot 1 - single storey</div>
         <div class="vf"><div><b>150</b>sqm built</div><div><b>123</b>sqm terraces</div><div><b>31</b>sqm pool</div><div><b>304</b>sqm total</div></div>
-        <div class="cost"><b>THB 15,850,000</b><span>Incl. furniture, solar and plot infrastructure (road, power, water, retaining wall) - $469K / EUR 419K</span><br><span class="est">ESTIMATE UNTIL CONTRACTOR QUOTE</span> <a href="#cost" style="color:#ecd5a6;font-size:13px">See the breakdown</a></div>
+        <div class="cost"><b>THB 15,850,000</b><span>Incl. furniture, solar and plot infrastructure (road, power, water, retaining wall) - $469K / EUR 419K</span><br><span class="est">ESTIMATE UNTIL CONTRACTOR QUOTE</span></div>
       </div>
       <div class="vcard">
         <h3>Villa 3 - up the slope</h3>
@@ -411,47 +449,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
     </div>
   </div>
     <p class="muted small">USD and EUR are indicative, at the rate of 2 Nov 2026: $1 = THB 33.76, EUR 1 = THB 37.865. Prices are in Thai baht.</p>
-</section>
-
-<section id="cost">
-  <span class="eyebrow">Build cost - open book</span>
-  <h2>How we got to THB 15.85M for Villa 1</h2>
-  <p class="lead">This is our estimate for Villa 1 plus the infrastructure for the whole land. It comes from our cost report, based on built area and a price per sqm. Here is every line.</p>
-
-  <h3 style="margin-top:26px;font-size:24px">1. The villa - by area</h3>
-  <table class="tbl">
-    <tr><th>Item</th><th class="r">Area</th><th class="r">THB / sqm</th><th class="r">THB</th></tr>
-    <tr><td>House - enclosed area</td><td class="r">150 sqm</td><td class="r">25,000</td><td class="r">3,750,000</td></tr>
-    <tr><td>Terraces</td><td class="r">123 sqm</td><td class="r">16,000</td><td class="r">1,968,000</td></tr>
-    <tr><td>Pool</td><td class="r">31 sqm</td><td class="r">24,000</td><td class="r">744,000</td></tr>
-    <tr class="sub"><td>Villa 1 - construction</td><td class="r">304 sqm</td><td class="r"></td><td class="r">6,462,000</td></tr>
-  </table>
-
-  <h3 style="margin-top:26px;font-size:24px">2. The land - infrastructure, done once</h3>
-  <table class="tbl">
-    <tr><th>Item</th><th class="r">THB</th></tr>
-    <tr><td>Access road<span class="d">111 sqm x THB 1,600</span></td><td class="r">177,560</td></tr>
-    <tr><td>Site infrastructure<span class="d">Retaining wall, power (transformer, meters), water, pump room, boundary walls, landscaping. Serves all villas on the land.</span></td><td class="r">4,854,200</td></tr>
-    <tr><td>Project management and supervision</td><td class="r">1,160,000</td></tr>
-    <tr><td>Contingency 5%</td><td class="r">632,688</td></tr>
-    <tr class="sub"><td>Minimum to build Villa 1 and the site</td><td class="r">13,286,448</td></tr>
-  </table>
-
-  <h3 style="margin-top:26px;font-size:24px">3. Ready to sell or rent</h3>
-  <table class="tbl">
-    <tr><th>Item</th><th class="r">THB</th></tr>
-    <tr><td>Furniture</td><td class="r">800,000</td></tr>
-    <tr><td>Solar panels</td><td class="r">180,000</td></tr>
-    <tr><td>Allowance - not priced yet<span class="d">Permit fees, structural and MEP drawings, site insurance, water connection.</span></td><td class="r">1,583,552</td></tr>
-    <tr class="tot"><td>Villa 1 - full estimate</td><td class="r">15,850,000</td></tr>
-  </table>
-  <p class="muted small">About THB 52,000 per sqm of total villa area (304 sqm), all-in, including the infrastructure for the whole land. The infrastructure is paid once - Villa 3 uses it too, so Villa 3 costs less (THB 9.4M estimate: 185 sqm house, 106 sqm terraces, 22 sqm pool, plus furniture and solar).</p>
-
-  <div class="invite">
-    <h3>You just finished a build on the island</h3>
-    <p>These numbers come from our report, not from a contractor quote. You know today's local prices better than any report.</p>
-    <p>You're more than welcome to go through every line, use your experience and your contractors, and build it for less. Every baht we save is profit for both of us.</p>
-  </div>
 </section>
 
 <section id="contact" class="cta">
