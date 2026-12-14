@@ -167,6 +167,13 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
 .money td{padding:5px 0;border-bottom:1px solid var(--line)}.money td.r{text-align:right;font-weight:600;font-variant-numeric:lining-nums tabular-nums}
 .money tr:last-child td{border:0;font-weight:700}
 @media (max-width:720px){.glance{grid-template-columns:1fr}}
+/* numbers in gold-amber */
+:root{--num:#b5781f}
+@media (prefers-color-scheme:dark){:root{--num:#e3a94a}}
+.facts b,.sizes b,.vf b,.g .num,.case.big .pct{color:var(--num)!important}
+.g.dark .num,.cost b{color:#f0b85a!important}
+.tbl td.r{color:var(--ink)} .tbl tr.sub td.r{color:var(--num)} .money td.r{color:var(--num)}
+.st .n{background:var(--num)}
 </style>
 
 <body>
