@@ -153,6 +153,20 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
 .invite{background:var(--night);color:#fff;border-radius:8px;padding:22px 24px;margin-top:22px}
 .invite h3{color:#ecd5a6;margin-bottom:8px} .invite p{color:#e8e2d6;margin:0 0 10px}
 @media (max-width:720px){.tbl{font-size:13.5px}.tbl th,.tbl td{padding:8px}}
+/* numbers: clean lining font */
+.facts b,.sizes b,.vf b,.cost b,.pkg .price,.case.big .pct,.g .num,.st .n{font-family:var(--body)!important;font-weight:600;letter-spacing:-.01em;font-variant-numeric:lining-nums tabular-nums}
+.facts b{font-size:24px}.cost b{font-size:26px}.case.big .pct{font-size:44px}
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.g{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:20px}
+.g .k{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:8px}
+.g .num{font-size:32px;line-height:1.1;color:var(--ink);margin-bottom:6px}
+.g p{font-size:15px;margin:0 0 6px}
+.g ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.g.dark{background:var(--night);border-color:var(--night);color:#fff}.g.dark .num{color:#ecd5a6}.g.dark p,.g.dark li{color:#e8e2d6}
+.money{width:100%;font-size:15px;border-collapse:collapse;margin-top:4px}
+.money td{padding:5px 0;border-bottom:1px solid var(--line)}.money td.r{text-align:right;font-weight:600;font-variant-numeric:lining-nums tabular-nums}
+.money tr:last-child td{border:0;font-weight:700}
+@media (max-width:720px){.glance{grid-template-columns:1fr}}
 </style>
 
 <body>
@@ -167,7 +181,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
     <h1>A beachfront development partnership</h1>
     <p class="sub">1,308 sqm with a Chanote title, from the road to the sea. You come in to finance and lead the build. We build, we sell, we split the developer profit.</p>
     <div class="btns">
-      <a class="btn gold" href="#deal">See the deal</a>
+      <a class="btn gold" href="#glance">See the deal</a>
       <a class="btn ghost" href="https://maps.app.goo.gl/wukt9KP7e4JA348t8" target="_blank" rel="noopener">Location</a>
     </div>
   </div></div>
@@ -182,6 +196,40 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
     <p>The deal, the land and the building plans are all below. I'm here for any question.</p>
     <p class="sig">Liran</p>
   </div>
+</section>
+
+<section id="glance">
+  <span class="eyebrow">The deal at a glance</span>
+  <h2>Four things to know</h2>
+  <div class="glance">
+    <div class="g">
+      <div class="k">1. What you put in</div>
+      <div class="num">THB 45.25M</div>
+      <table class="money">
+        <tr><td>Land buyout</td><td class="r">20,000,000</td></tr>
+        <tr><td>Build - Villa 1 + Villa 3 (estimate)</td><td class="r">25,250,000</td></tr>
+        <tr><td>Total, before taxes and fees</td><td class="r">45,250,000</td></tr>
+      </table>
+    </div>
+    <div class="g dark">
+      <div class="k">2. What you get</div>
+      <div class="num">75%</div>
+      <p>75% of the project and of the developer profit.</p>
+      <p>You lead the construction. I lead marketing and sales. My Thai partner handles the authorities.</p>
+    </div>
+    <div class="g">
+      <div class="k">3. What we build</div>
+      <div class="num">2-3 villas</div>
+      <p>Plan B: Villa 1 on the beach and Villa 3 up the slope, with a shared garden.</p>
+      <p>Or Plan A: three villas. We decide together.</p>
+    </div>
+    <div class="g">
+      <div class="k">4. The strategy</div>
+      <div class="num">Sell or keep</div>
+      <ul><li><b>Sell all</b> - take the full developer profit.</li><li><b>Keep the beach villa</b> - enjoy it, and sell the second (and third) villa.</li></ul>
+    </div>
+  </div>
+  <p class="muted small" style="margin-top:12px">Build figures are estimates until a contractor quote - see the full breakdown below.</p>
 </section>
 
 <section id="deal">
@@ -218,15 +266,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
     <li><b>Build and sell.</b> You fund and lead the build. I run marketing and sales. My Thai partner handles the authorities.</li>
     <li><b>Split the profit.</b> The developer profit is split 75 / 25.</li>
   </ol>
-</section>
-
-<section id="flex">
-  <span class="eyebrow">Flexible exit</span>
-  <h2>Sell everything, or keep one</h2>
-  <div class="two">
-    <div class="case"><h3>Sell all</h3><p>We build and sell all the villas, and take the full developer profit.</p></div>
-    <div class="case"><h3>Keep the beach villa</h3><p>We keep the villa on the beach and enjoy it. We sell the villa (or the two villas) behind it. This works with either building plan below.</p></div>
-  </div>
 </section>
 
 <section id="land">
@@ -346,17 +385,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;font-size:12.5px;col
     <p>These numbers come from our report, not from a contractor quote. You know today's local prices better than any report.</p>
     <p>You're more than welcome to go through every line, use your experience and your contractors, and build it for less. Every baht we save is profit for both of us.</p>
   </div>
-</section>
-
-<section id="capital">
-  <span class="eyebrow">Your capital - indication</span>
-  <h2>What it takes, with Plan B</h2>
-  <ul class="facts f3">
-    <li><b>THB 20M</b>land buyout</li>
-    <li><b>THB 25.25M</b>build - Villa 1 + Villa 3 (estimate)</li>
-    <li><b>THB 45.25M</b>total, before taxes and fees</li>
-  </ul>
-  <p class="muted small">Build figures are estimates until a contractor quote. The final number depends on the build we choose together - and on the prices you can get.</p>
 </section>
 
 <section id="contact" class="cta">
